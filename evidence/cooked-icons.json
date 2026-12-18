@@ -1,0 +1,113 @@
+{
+  "candidateTextureManifestSha256": "61e2f821414c48d6f164b11ddca268518bc0597f9f3cdfa52b14f8ee6a080d5b",
+  "catalogSha256": "fda8d4604e5ac5277e7d1f18e3e07cc9856f3db1b4daa12b44157fcac9f3360f",
+  "distinctPrimaryIcons": 839,
+  "exportHeadersRead": 930,
+  "ioStoreContainers": 100,
+  "items": 925,
+  "itemsWithVerifiedFallback": 13,
+  "itemsWithVerifiedPrimary": 899,
+  "itemsWithoutVerifiedArt": 13,
+  "legacyFilenameMatches": [],
+  "legacyPaks": 107,
+  "profile": "Default",
+  "retoc": "retoc_cli 0.1.5",
+  "scope": "Offline file audit of configured full object paths against cooked top-level Texture2D exports.",
+  "textureClassGlobalIndex": "6598825307003812463",
+  "verifiedFallbacks": {
+    "GunSVU_CQB_SP": {
+      "container": "pakchunk16-Windows.utoc",
+      "fallback": "/Game/GameLite/FPS_Game/UIRemaster/UITextures/Inventory/WeaponAndAttachments/SVU/T_inv_w_svu_body.T_inv_w_svu_body",
+      "identity": "same SID in retail/DLC inventory CFG",
+      "primary": "/Standard/Icons/Weapons/SVU/Body/T_inv_svu_unique.T_inv_svu_unique"
+    },
+    "KpLootCaseBandit": {
+      "container": "LootingItemsStalker2-Windows-NewContent.utoc",
+      "fallback": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCaseBandit.T_KpLootCaseBandit",
+      "identity": "StaticMesh'/LootingItems/_Stalker_2/Items/Meshes/SM_KpLootCaseBandit.SM_KpLootCaseBandit'",
+      "primary": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCrateBandits.T_KpLootCrateBandits"
+    },
+    "KpLootCaseCorps": {
+      "container": "LootingItemsStalker2-Windows-NewContent.utoc",
+      "fallback": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCaseCorps.T_KpLootCaseCorps",
+      "identity": "StaticMesh'/LootingItems/_Stalker_2/Items/Meshes/SM_KpLootCaseCorps.SM_KpLootCaseCorps'",
+      "primary": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCrateCorps.T_KpLootCrateCorps"
+    },
+    "KpLootCaseDuty": {
+      "container": "LootingItemsStalker2-Windows-NewContent.utoc",
+      "fallback": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCaseDuty.T_KpLootCaseDuty",
+      "identity": "StaticMesh'/LootingItems/_Stalker_2/Items/Meshes/SM_KpLootCaseDuty.SM_KpLootCaseDuty'",
+      "primary": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCrateDuty.T_KpLootCrateDuty"
+    },
+    "KpLootCaseFreedom": {
+      "container": "LootingItemsStalker2-Windows-NewContent.utoc",
+      "fallback": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCaseFreedom.T_KpLootCaseFreedom",
+      "identity": "StaticMesh'/LootingItems/_Stalker_2/Items/Meshes/SM_KpLootCaseFreedom.SM_KpLootCaseFreedom'",
+      "primary": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCrateFreedom.T_KpLootCrateFreedom"
+    },
+    "KpLootCaseLoner": {
+      "container": "LootingItemsStalker2-Windows-NewContent.utoc",
+      "fallback": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCaseLoner.T_KpLootCaseLoner",
+      "identity": "StaticMesh'/LootingItems/_Stalker_2/Items/Meshes/SM_KpLootCaseLoner.SM_KpLootCaseLoner'",
+      "primary": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCrateLoners.T_KpLootCrateLoners"
+    },
+    "KpLootCaseMercenary": {
+      "container": "LootingItemsStalker2-Windows-NewContent.utoc",
+      "fallback": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCaseMercs.T_KpLootCaseMercs",
+      "identity": "StaticMesh'/LootingItems/_Stalker_2/Items/Meshes/SM_KpLootCaseMercs.SM_KpLootCaseMercs'",
+      "primary": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCrateMercs.T_KpLootCrateMercs"
+    },
+    "KpLootCaseMilitary": {
+      "container": "LootingItemsStalker2-Windows-NewContent.utoc",
+      "fallback": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCaseISPF.T_KpLootCaseISPF",
+      "identity": "StaticMesh'/LootingItems/_Stalker_2/Items/Meshes/SM_KpLootCaseISPF.SM_KpLootCaseISPF'",
+      "primary": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCrateIPSF.T_KpLootCrateIPSF"
+    },
+    "KpLootCaseMonolith": {
+      "container": "LootingItemsStalker2-Windows-NewContent.utoc",
+      "fallback": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCaseMonolith.T_KpLootCaseMonolith",
+      "identity": "StaticMesh'/LootingItems/_Stalker_2/Items/Meshes/SM_KpLootCaseMonolith.SM_KpLootCaseMonolith'",
+      "primary": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCrateMonolith.T_KpLootCrateMonolith"
+    },
+    "KpLootCaseNoon": {
+      "container": "LootingItemsStalker2-Windows-NewContent.utoc",
+      "fallback": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCaseNoon.T_KpLootCaseNoon",
+      "identity": "StaticMesh'/LootingItems/_Stalker_2/Items/Meshes/SM_KpLootCaseNoon.SM_KpLootCaseNoon'",
+      "primary": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCrateNoon.T_KpLootCrateNoon"
+    },
+    "KpLootCaseScience": {
+      "container": "LootingItemsStalker2-Windows-NewContent.utoc",
+      "fallback": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCaseScientists.T_KpLootCaseScientists",
+      "identity": "StaticMesh'/LootingItems/_Stalker_2/Items/Meshes/SM_KpLootCaseScientists.SM_KpLootCaseScientists'",
+      "primary": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCrateScientists.T_KpLootCrateScientists"
+    },
+    "KpLootCaseSpark": {
+      "container": "LootingItemsStalker2-Windows-NewContent.utoc",
+      "fallback": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCaseSpark.T_KpLootCaseSpark",
+      "identity": "StaticMesh'/LootingItems/_Stalker_2/Items/Meshes/SM_KpLootCaseSpark.SM_KpLootCaseSpark'",
+      "primary": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCrateSpark.T_KpLootCrateSpark"
+    },
+    "KpLootCaseWard": {
+      "container": "LootingItemsStalker2-Windows-NewContent.utoc",
+      "fallback": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCaseWard.T_KpLootCaseWard",
+      "identity": "StaticMesh'/LootingItems/_Stalker_2/Items/Meshes/SM_KpLootCaseWard.SM_KpLootCaseWard'",
+      "primary": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpLootCrateWard.T_KpLootCrateWard"
+    }
+  },
+  "verifiedPrimaryIcons": 813,
+  "withoutVerifiedArt": {
+    "KpAmulet1": "/LootingItems/_Stalker_2/Items/Textures/Icons/KpAmulet1.KpAmulet1",
+    "KpAmulet2": "/LootingItems/_Stalker_2/Items/Textures/Icons/KpAmulet2.KpAmulet2",
+    "KpChainlet1": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpChainlet1.T_KpChainlet1",
+    "KpChainlet2": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpChainlet2.T_KpChainlet2",
+    "KpGroomingKit": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpGroomingKit.T_KpGroomingKit",
+    "KpJewelleryBox": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpJewelleryBox.T_KpJewelleryBox",
+    "KpOphthalmoscope": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpOphthalmoscope.T_KpOphthalmoscope",
+    "KpPortableConsole": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpPortableConsole.T_KpPortableConsole",
+    "KpScissorsUsage": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpScissorsUsage.T_KpScissorsUsage",
+    "KpWallet": "/LootingItems/_Stalker_2/Items/Textures/Icons/T_KpWallet.T_KpWallet",
+    "OXAGripFingerStop": "/Standard/Icons/Attachments/Foregrip/T_att_foregrip_fingerstop.T_att_foregrip_fingerstop",
+    "OXAGripHandStop": "/Standard/Icons/Attachments/Foregrip/T_att_foregrip_handstop.T_att_foregrip_handstop",
+    "OXA_Scope_OKP7": "/Standard/Icons/Attachments/Scope/T_att_scope_okp7.T_att_scope_okp7"
+  }
+}

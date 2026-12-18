@@ -1,0 +1,116 @@
+{
+  "editorConfirmed": {
+    "CustomConsoleManagerMH": [
+      "XRemoveEffectFromPlayer",
+      "XApplyMainHandWeaponUpgradeBySID"
+    ],
+    "CustomConsoleManagerRK": [
+      "XSetGodMode",
+      "XApplyEffectOnPlayer",
+      "XSpawnItemContainer",
+      "XCreateItemInInventoryByID",
+      "XApplyUpgradeBySID",
+      "XRevertUpgradeBySID"
+    ],
+    "UpgradeMenuWidget": [
+      "OnApplyUpgrade",
+      "OnRevertLastUpgrade",
+      "OnUpgradeClick"
+    ]
+  },
+  "editorPCExposesGetMoney": true,
+  "headers": {
+    "CustomConsoleManagerBuild": {
+      "operations": [
+        "void XRepairCurrentWeapon()"
+      ],
+      "sha256": "22dd4138484d430aa5e9f7693d5bb9a9b5036f96eeded737aa00065c841f76dd"
+    },
+    "CustomConsoleManagerMH": {
+      "operations": [
+        "void XApplyMainHandWeaponUpgradeBySID(const FString& UpgradePrototypeSID) const"
+      ],
+      "sha256": "977798c008cf95274ea3a1b5efb2b4f4da36be331777e71d6b59cad7cacb93e5"
+    },
+    "CustomConsoleManagerRK": {
+      "operations": [
+        "void XRevertUpgradeBySID(const FString& ItemPrototypeSID, const FString& UpgradePrototypeSID) const",
+        "void XDealDurabilityDamage(int32 ItemUID, float DurabilityDamage) const",
+        "void XApplyUpgradeBySID(const FString& ItemPrototypeSID, const FString& UpgradePrototypeSID) const"
+      ],
+      "sha256": "0ed7882b93bed2cfdac603bf7f9d1faafda5343ed19e845c597cb2e348f5a5eb"
+    },
+    "UpgradeMenuWidget": {
+      "operations": [
+        "void OnUpgradeClick(const FString& UpgradeID, UUpgradeSlot* InCurrentSlot)",
+        "void OnRevertLastUpgrade()",
+        "void OnRepair()",
+        "void OnApplyUpgrade(const FString& UpgradeID, UUpgradeSlot* InCurrentSlot)"
+      ],
+      "sha256": "df748ecfcac98f627711ea25b2758dda18d1f4b913a8884b3d4a992866ad418e",
+      "uidProperties": []
+    },
+    "UpgradeSlot": {
+      "operations": [],
+      "sha256": "86af6f09f1a5f103cc99787fdcd64d34cbd75962811d9765d63474ccaf3faad3",
+      "uidProperties": []
+    },
+    "UpgradeSlotData": {
+      "operations": [],
+      "sha256": "f136b34f3f6f282d336aec004e4cc8060b23af40ca8a8c80dc3a7d04b2886799",
+      "uidProperties": []
+    }
+  },
+  "retail": {
+    "exportCount": 760,
+    "file": "Stalker2-Win64-Shipping.exe",
+    "sha256": "2bd3f115b959a8eee7e5c4b42b0142dd0025bd437e1014f92dfc60b9afee5479"
+  },
+  "selectedItemReads": {
+    "freeRepairSelectsComponent": {
+      "length": 21,
+      "matchesReviewedBuild": true,
+      "rva": "0x6bbc767",
+      "sha256": "093b4e315a53fcbc90ef8649dfd77656575706eef5a24f189b7b5b0535d8b98d"
+    },
+    "getMoneyBody": {
+      "length": 39,
+      "matchesReviewedBuild": true,
+      "rva": "0x6896c12",
+      "sha256": "0514fd4752266df3723c19a3a78fd2f3fd7b5f8e5d0d9c628ac933ed4f8e3ad4"
+    },
+    "getMoneyThunk": {
+      "length": 39,
+      "matchesReviewedBuild": true,
+      "rva": "0x66e6202",
+      "sha256": "b7d6ec6c16f978c5c8ccf3c806e0435365ad8923eeeb5ce61845b8bbfd1d689f"
+    },
+    "paidRepairChargesAfterRestore": {
+      "length": 20,
+      "matchesReviewedBuild": true,
+      "rva": "0x6c99e44",
+      "sha256": "4308bc57084aeb4f227d279d28cfbb435ece778fc8c7ead2882f59290d5c4b51"
+    },
+    "repairChecksWalletAndCondition": {
+      "length": 70,
+      "matchesReviewedBuild": true,
+      "rva": "0x6c99d64",
+      "sha256": "1f4a741f406c9b49d72ba1cfbb96871e05b1a6ce2c9ad8277d8efd150fc905ed"
+    },
+    "repairReadsSameConditionAgain": {
+      "length": 15,
+      "matchesReviewedBuild": true,
+      "rva": "0x6c99dcd",
+      "sha256": "797a32c6d2f9a6b1eb7eb54bd37c7bfcd7f7a92355cd8da264d6cd17303a6e8a"
+    }
+  },
+  "source": "Offline PE export tables, public reflected header declarations and local editor reflection evidence.",
+  "ue4ss": {
+    "cppLuaStartHooks": 4,
+    "exportCount": 4377,
+    "file": "UE4SS.dll",
+    "luaMadeSimpleRegistration": true,
+    "rawLuaApiExports": [],
+    "sha256": "c253d52bda795bc9f76181045d9182c5b5851697ea5cf8ddde552bf65c124c72"
+  }
+}
